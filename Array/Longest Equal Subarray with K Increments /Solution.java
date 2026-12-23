@@ -1,3 +1,9 @@
+/*
+Problem: Longest Equal Subarray with K Increments
+Approach: Sliding Window + Monotonic Deque
+Time Complexity: O(n)
+Space Complexity: O(n)
+*/
 
 import java.util.*;
 
