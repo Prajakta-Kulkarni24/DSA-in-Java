@@ -1,3 +1,8 @@
+/* Problem: Lexicographically Largest Bitonic Sequence
+   Approach: Greedy Algorithm
+   Time Complexity: O(n)
+  Space Complexity: O(n)
+*/
 
 class Solution {
     public int[] bitonicArray(int n, int l, int r) {
